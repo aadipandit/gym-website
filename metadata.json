@@ -1,0 +1,7 @@
+{
+  "name": "Prime Gym Ludhiana",
+  "description": "High-energy fitness center in Ludhiana, Punjab. Specializing in strength training, weight loss, and professional bodybuilding guidance with direct owner access.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
